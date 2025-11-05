@@ -1,0 +1,31 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor and temp files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Node/npm stuff (if you ever use browser-sync or wrangler locally)
+node_modules/
+dist/
+
+# Logs or cache
+*.log
+.cache/
+.tmp/
+
+# Deployment artifacts
+public/
+_build/
+
+# Hugo (if you later convert it)
+resources/_gen/
+
+# Ignore backup or temporary archives
+*.tar.gz
+*.zip
+*.bak
